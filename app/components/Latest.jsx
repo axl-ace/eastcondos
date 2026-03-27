@@ -18,7 +18,7 @@ const Latest = () => {
 				</div>
 				<div className="">
 					<p className=" leading-tight text-skin-black">
-						Star informed and updated with the latest trends, home{" "}
+						Stay informed and updated with the latest trends, home{" "}
 						<br className="hidden desktop:block" />
 						improvement ideas, and our clients story who have
 						<br className="hidden desktop:block" /> achieved their real estate
@@ -37,18 +37,18 @@ const Latest = () => {
 					className="relative overflow-hidden h-[25rem]  desktop:h-full desktop:flex-1 rounded-xl p-4 flex flex-col justify-end"
 				>
 					<div className="bg-black flex items-center justify-center absolute top-4 right-4 p-2 rounded-full">
-						<HeartIcon className="h-[22px] w[22px] text-red-600  stroke-5" />
+						<HeartIcon className="h-[22px] w-[22px] text-red-600  stroke-5" />
 					</div>
 					<div className="flex flex-col justify-between rounded-xl w-full h-[11rem] p-4 bg-skin-dark">
 						<div className="flex justify-between items-center relative">
 							<div className="flex items-center">
 								<span className="font-medium text-skin-mutted underline">
-									Unigue House
+									Unique House
 								</span>
 							</div>
 							<div className=" ">
 								<div className="bg-skin-green flex items-center justify-center p-3 rounded-full ">
-									<ArrowUpRightIcon className="desktop:h-[22px] h-[18px] w-[18px] desktop:w[22px] text-skin-base" />
+									<ArrowUpRightIcon className="desktop:h-[22px] h-[18px] w-[18px] desktop:w-[22px] text-skin-base" />
 								</div>
 							</div>
 						</div>
@@ -73,7 +73,7 @@ const Latest = () => {
 					className="relative desktop:h-full h-[25rem] desktop:flex-1  overflow-hidden rounded-xl"
 				>
 					<div className="bg-black flex items-center justify-center absolute top-4 right-4 p-2 rounded-full">
-						<HeartIcon className="h-[22px] w[22px] text-red-600  stroke-5" />
+						<HeartIcon className="h-[22px] w-[22px] text-red-600  stroke-5" />
 					</div>
 				</div>
 				<div
@@ -86,7 +86,7 @@ const Latest = () => {
 					className=" relative desktop:h-full h-[25rem] desktop:flex-1 overflow-hidden rounded-xl"
 				>
 					<div className="bg-black flex items-center justify-center absolute top-4 right-4 p-2 rounded-full">
-						<HeartIcon className="h-[22px] w[22px] text-red-600  stroke-5" />
+						<HeartIcon className="h-[22px] w-[22px] text-red-600  stroke-5" />
 					</div>
 				</div>
 			</div>

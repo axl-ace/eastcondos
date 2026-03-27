@@ -6,6 +6,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 import {SIDENAV_ITEMS} from '../Constants/side-nav'
+import { ChevronDownIcon } from "@heroicons/react/24/outline";
 import { motion, useCycle } from "framer-motion";
 
 
@@ -158,7 +159,7 @@ const MenuItemWithSubMenu = ({
 							{item.title}
 						</span>
 						<div className={`${subMenuOpen && "rotate-180"}`}>
-							<Icon icon="lucide:chevron-down" width="24" height="24" />
+							<ChevronDownIcon className="h-6 w-6" />
 						</div>
 					</div>
 				</button>

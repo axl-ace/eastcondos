@@ -24,7 +24,7 @@ const Achievements = () => {
 				</div>
 				<div className="">
 					<p className="text-skin-black">
-						A cutting-edge real state agent that offers a seamless <br className="hidden desktop:block" /> and
+						A cutting-edge real estate agent that offers a seamless <br className="hidden desktop:block" /> and
 						immersive experience for finding your dream home <br className="hidden desktop:block" /> in the heart
 						of the city{" "}
 					</p>

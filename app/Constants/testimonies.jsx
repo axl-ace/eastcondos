@@ -3,13 +3,13 @@ export const testimonies = [
 		id: 1,
 		Author: "Rachel Hadid",
 		Quote:
-			"Choosing this real estate service was the best decision I have ever made.Their team demostrated exceptional professionalism and expertise. I highly recommend their services to anyone!",
+			"Choosing this real estate service was the best decision I have ever made.Their team demonstrated exceptional professionalism and expertise. I highly recommend their services to anyone!",
 	},
 	{
 		id: 2,
 		Author: "Louis Padtrige",
 		Quote:
-			"Their expert negotion skills helped me sell my property at a great price in no time. I would definitely work with them again.",
+			"Their expert negotiation skills helped me sell my property at a great price in no time. I would definitely work with them again.",
 	},
 	{
 		id: 3,

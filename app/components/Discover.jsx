@@ -36,7 +36,7 @@ const Discover = () => {
 					className="relative w-full desktop:w-[50%] overflow-hidden desktop:h-full h-[25rem] rounded-xl p-4 flex flex-col justify-end"
 				>
 					<div className="bg-black flex items-center justify-center absolute top-4 right-4 p-2 rounded-full">
-						<HeartIcon className="h-[22px] w[22px] text-red-600  stroke-5" />
+						<HeartIcon className="h-[22px] w-[22px] text-red-600  stroke-5" />
 					</div>
 
 					<div className="desktop:hidden block">
@@ -77,8 +77,8 @@ const Discover = () => {
 								<span className="font-bold text-skin-base text-[40px]">
 									$1,200,000
 								</span>
-								<div className="bg-skin-greenflex items-center justify-center absolute top-0 right-0 p-3 rounded-full">
-									<ArrowUpRightIcon className="h-[22px] w[22px] text-skin-base" />
+								<div className="bg-skin-green flex items-center justify-center absolute top-0 right-0 p-3 rounded-full">
+									<ArrowUpRightIcon className="h-[22px] w-[22px] text-skin-base" />
 								</div>
 							</div>
 							<div className="flex justify-between">
@@ -115,7 +115,7 @@ const Discover = () => {
 						className="desktop:h-[50%] h-[25rem]  relative w-full overflow-hidden rounded-xl"
 					>
 						<div className="bg-black flex items-center justify-center absolute top-4 right-4 p-2 rounded-full">
-							<HeartIcon className="h-[22px] w[22px] text-red-600  stroke-5" />
+							<HeartIcon className="h-[22px] w-[22px] text-red-600  stroke-5" />
 						</div>
 					</div>
 					<div className="flex flex-col desktop:flex-row desktop:justify-between h-full desktop:h-[50%] w-full desktop:overflow-hidden rounded-xl gap-4">
@@ -129,7 +129,7 @@ const Discover = () => {
 							className="desktop:w-[50%] desktop:h-full h-[25rem]  relative overflow-hidden rounded-xl"
 						>
 							<div className="bg-black flex items-center justify-center absolute top-4 right-4 p-2 rounded-full">
-								<HeartIcon className="h-[22px] w[22px] text-red-600  stroke-5" />
+								<HeartIcon className="h-[22px] w-[22px] text-red-600  stroke-5" />
 							</div>
 						</div>
 
@@ -143,7 +143,7 @@ const Discover = () => {
 							className="desktop:h-full h-[25rem] relative desktop:w-[50%] w-full overflow-hidden rounded-xl"
 						>
 							<div className="bg-black flex items-center justify-center absolute top-4 right-4 p-2 rounded-full">
-								<HeartIcon className="h-[22px] w[22px] text-red-600  stroke-5" />
+								<HeartIcon className="h-[22px] w-[22px] text-red-600  stroke-5" />
 							</div>
 						</div>
 					</div>
